@@ -1,0 +1,11 @@
+node_modules/
+modelos/
+biblioteca/
+ferramentas/
+venv*/
+marca.json
+*.mp4
+*.wav
+*.mp3
+.env*
+pip/
